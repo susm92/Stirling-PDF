@@ -39,6 +39,10 @@ For a full feature list, see the docs: **https://docs.stirlingpdf.com**
 ```bash
 docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf
 ```
+OR
+```bash
+docker compose up -d
+```
 
 Then open: http://localhost:8080
 
